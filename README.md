@@ -1,4 +1,4 @@
-Hi, I'm G.Umadevi! 👋
+ Hi, I'm G.Umadevi! 👋
 
 🎓 B.Tech Computer Science Engineering Student
 
