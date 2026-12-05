@@ -1,16 +1,45 @@
-## Hi there 👋
+Hi, I'm G.Umadevi! 👋
 
-<!--
-**gumauma2006-sketch/gumauma2006-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering Student
 
-Here are some ideas to get you started:
+I'm an aspiring developer interested in Web Development and Data Analytics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning new technologies and building practical projects to improve my skills.
+
+💻 Skills
+
+- HTML
+- CSS
+- JavaScript
+- Google Sheets
+- Spreadsheet Formulas
+- Data Analysis
+- Data Visualization
+
+🚀 My Projects
+
+1. Weather App
+
+A responsive weather application that displays current weather and a 5-day forecast using the OpenWeather API.
+
+2. Sales Data Analysis
+
+Analyzed sales data using spreadsheets, formulas, and charts to understand business performance.
+
+3. Student Marks Analysis
+
+Analyzed student marks using Google Sheets, including data cleaning, formulas, performance analysis, and charts.
+
+🎯 Currently Learning
+
+- Front-End Web Development
+- Data Analytics
+- Improving problem-solving skills
+
+📫 Connect With Me
+
+- GitHub: "gumauma2006-sketch" (https://github.com/gumauma2006-sketch)
+
+---
+
+⭐ Thanks for visiting my profile!
