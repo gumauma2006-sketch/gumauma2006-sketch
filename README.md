@@ -18,15 +18,15 @@ I enjoy learning new technologies and building practical projects to improve my 
 
 🚀 My Projects
 
-1. Weather App
+1. "Weather App" (https://github.com/gumauma2006-sketch/weather-app)
 
 A responsive weather application that displays current weather and a 5-day forecast using the OpenWeather API.
 
-2. Sales Data Analysis
+2. "Sales Data Analysis" (https://github.com/gumauma2006-sketch/Sales-data-analysis)
 
 Analyzed sales data using spreadsheets, formulas, and charts to understand business performance.
 
-3. Student Marks Analysis
+3. "Student Marks Analysis" (https://github.com/gumauma2006-sketch/Student-marks-analysis)
 
 Analyzed student marks using Google Sheets, including data cleaning, formulas, performance analysis, and charts.
 
